@@ -4,14 +4,14 @@ Et frittstående norsk kompendium som forklarer geografisk IT for deg med teknis
 
 **Versjon 1.0 (november 2026). Skrevet av Claude (Anthropic) i samarbeid med Alexander S. Nossum.** Kompendiet er utviklet i tilknytning til emnet IS-930 ved Universitetet i Agder, men kan leses uavhengig av kurset.
 
-Repoet inneholder to ting:
+Repoet inneholder to ting (struktur og vedlikehold står i [CONTRIBUTE.md](CONTRIBUTE.md)):
 
 1. **Kompendiet for mennesker**: én HTML-fil med 19 kapitler, oppgaver, ordliste og kilder.
 2. **En LLM-utgave**: en skill og plugin (`geo-it-ki` i `kompendium-geo-ki`) som lar KI-agenter slå opp i kompendiet kapittel for kapittel, uten å laste alt på en gang.
 
 ## Kom i gang: les kompendiet
 
-- **På nett:** [alexanno.github.io/kompendium-geografisk-it-ki](https://alexanno.github.io/kompendium-geografisk-it-ki/) (krever at GitHub Pages er slått på for `docs/`, se [Publisering](#publisering)).
+- **På nett:** [alexanno.github.io/kompendium-geografisk-it-ki](https://alexanno.github.io/kompendium-geografisk-it-ki/) .
 - **Lokalt:** last ned repoet og åpne `docs/index.html` i nettleseren. Bildene ligger i `docs/bilder/`, og siden kan skrives ut (Ctrl/Cmd+P).
 
 Start med forordet. Det forklarer hvordan kapitlene henger sammen, og kapittel 1–3 gir grunnlaget. Oppgavene i vedlegg A kan gjøres uten fasit.
@@ -58,40 +58,9 @@ Gi agenten filen `AGENTS.md` og mappen `skills/geo-it-ki/`, og be den lese `SKIL
 
 Spør for eksempel: «Jeg skal buffre bygg i EPSG:4326 med 100 meter. Hva er problemet, og hva bør jeg gjøre?» En agent som bruker skillen skal nevne at avstander regnes i koordinatsystemets enhet (grader i 4326) og anbefale et projisert CRS i meter, og vise til kompendiets kapittel 2.2 eller 10. Mangler svaret dette, ble ikke skillen lastet. Sjekk at den er installert og at agenten er startet på nytt.
 
-## Hva ligger hvor
+## Feil og forslag
 
-```
-.
-├── docs/                         # kompendiet (index.html + bilder/), også GitHub Pages
-├── skills/geo-it-ki/             # skillen
-│   ├── SKILL.md                  #   grunnregler og tabell over filer (håndskrevet)
-│   └── references/               #   ett kapittel per fil (generert)
-├── chatgpt/                      # instruksjoner, kunnskapsfiler og samlet tekstutgave
-├── .claude-plugin/               # Claude Code: plugin.json og marketplace.json
-├── plugin.json                   # portabelt pluginmanifest (OpenAI/Agent Plugins)
-├── .agents/plugins/              # marketplace for Codex/ChatGPT
-├── scripts/html_til_markdown.py  # genererer references/ og chatgpt/ fra docs/index.html
-├── AGENTS.md  CLAUDE.md          # for agenter som leser eller jobber i repoet
-└── .github/workflows/sjekk.yml   # sjekker at genererte filer er oppdatert
-```
-
-## Bidra og vedlikehold
-
-- Kompendiet (`docs/index.html`) er en enkelt HTML-fil som redigeres for hånd. Følg stilen og kapittelmalen som allerede finnes: `h2` med `id="kN"`, «Kort sagt»-boks, nummererte `h3`, og en kildeliste med lenker til slutt.
-- Etter endringer: kjør `python3 scripts/html_til_markdown.py` (bare Python 3, ingen pakker), og commit også de genererte filene. GitHub Action `sjekk.yml` feiler ellers. Rediger aldri `skills/geo-it-ki/references/` eller `chatgpt/kunnskap/` for hånd.
-- Hold tabellen i `skills/geo-it-ki/SKILL.md` i takt med filnavnene.
-- Valider pluginen: `claude plugin validate .`
-- Meld feil og forslag som issues. Fakta skal ha kilde. Priser, versjoner og stjernetall endrer seg, så sjekk dem før du retter.
-
-## Publisering
-
-Repoet ligger på [github.com/alexanno/kompendium-geografisk-it-ki](https://github.com/alexanno/kompendium-geografisk-it-ki), og `main` er standardgrenen. Slik er det satt opp:
-
-- **Kompendiet på nett:** GitHub Pages leser mappen `docs/` på `main` (*Settings → Pages → Deploy from a branch → `main` og `/docs`*). Siden får adressen [alexanno.github.io/kompendium-geografisk-it-ki](https://alexanno.github.io/kompendium-geografisk-it-ki/).
-- **Claude Code:** marketplace og plugin hentes direkte fra repoet (se «Kom i gang» over). Nye versjoner når brukerne ved neste `/plugin marketplace update`. Øk `version` i `.claude-plugin/plugin.json` og `plugin.json` når du gir ut en ny versjon.
-- **skills.sh og andre agenter:** `npx skills add alexanno/kompendium-geografisk-it-ki` leser `skills/` fra det offentlige repoet. En eventuell oppføring i skills.sh sin katalog følger deres egne regler.
-
-Når du endrer kompendiet: rediger `docs/index.html`, kjør `python3 scripts/html_til_markdown.py`, og commit alt til `main`. GitHub Action `sjekk.yml` feiler hvis de genererte filene ikke er med.
+Fant du en feil, eller har du et forslag? Opprett et [issue](https://github.com/alexanno/kompendium-geografisk-it-ki/issues). Vil du selv rette eller bygge videre, se [CONTRIBUTE.md](CONTRIBUTE.md).
 
 ## Om bruk av KI i dette kompendiet
 
