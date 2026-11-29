@@ -11,7 +11,7 @@ Repoet inneholder to ting (struktur og vedlikehold står i [CONTRIBUTE.md](CONTR
 
 ## Kom i gang: les kompendiet
 
-- **På nett:** [alexanno.github.io/kompendium-geografisk-it-ki](https://alexanno.github.io/kompendium-geografisk-it-ki/) .
+- **På nett:** [alexanno.github.io/kompendium-geografisk-it-ki](https://alexanno.github.io/kompendium-geografisk-it-ki/).
 - **Lokalt:** last ned repoet og åpne `docs/index.html` i nettleseren. Bildene ligger i `docs/bilder/`, og siden kan skrives ut (Ctrl/Cmd+P).
 
 Start med forordet. Det forklarer hvordan kapitlene henger sammen, og kapittel 1–3 gir grunnlaget. Oppgavene i vedlegg A kan gjøres uten fasit.
