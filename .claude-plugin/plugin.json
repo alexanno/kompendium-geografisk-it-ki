@@ -1,6 +1,7 @@
 {
   "name": "kompendium-geo-ki",
   "version": "1.0.0",
+  "license": "CC-BY-4.0",
   "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter: koordinatsystemer, norske geodata, formater, spatial SQL, ruter og nettverk, nærhet/tetthet/dekning, verktøy, arkitektur og kritisk bruk av KI. Skill med progressive disclosure.",
   "author": { "name": "Claude (Anthropic) i samarbeid med Alexander S. Nossum" },
   "homepage": "https://github.com/alexanno/kompendium-geografisk-it-ki",

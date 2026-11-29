@@ -85,9 +85,13 @@ Spør for eksempel: «Jeg skal buffre bygg i EPSG:4326 med 100 meter. Hva er pro
 
 ## Publisering
 
-1. Opprett repoet `kompendium-geografisk-it-ki` på GitHub (eller endre navn og lenker: søk etter `alexanno/kompendium-geografisk-it-ki` i README, `docs/index.html` og manifestene).
-2. Slå på GitHub Pages: *Settings → Pages → Deploy from a branch → `main` og mappen `/docs`*.
-3. For [skills.sh](https://skills.sh/): installasjon med `npx skills add alexanno/kompendium-geografisk-it-ki` fungerer direkte fra et offentlig repo. Oppføring i katalogen avhenger av skills.sh sine egne regler.
+Repoet ligger på [github.com/alexanno/kompendium-geografisk-it-ki](https://github.com/alexanno/kompendium-geografisk-it-ki), og `main` er standardgrenen. Slik er det satt opp:
+
+- **Kompendiet på nett:** GitHub Pages leser mappen `docs/` på `main` (*Settings → Pages → Deploy from a branch → `main` og `/docs`*). Siden får adressen [alexanno.github.io/kompendium-geografisk-it-ki](https://alexanno.github.io/kompendium-geografisk-it-ki/).
+- **Claude Code:** marketplace og plugin hentes direkte fra repoet (se «Kom i gang» over). Nye versjoner når brukerne ved neste `/plugin marketplace update`. Øk `version` i `.claude-plugin/plugin.json` og `plugin.json` når du gir ut en ny versjon.
+- **skills.sh og andre agenter:** `npx skills add alexanno/kompendium-geografisk-it-ki` leser `skills/` fra det offentlige repoet. En eventuell oppføring i skills.sh sin katalog følger deres egne regler.
+
+Når du endrer kompendiet: rediger `docs/index.html`, kjør `python3 scripts/html_til_markdown.py`, og commit alt til `main`. GitHub Action `sjekk.yml` feiler hvis de genererte filene ikke er med.
 
 ## Om bruk av KI i dette kompendiet
 
@@ -95,4 +99,6 @@ Claude (Anthropic) har skrevet utkast til tekst og struktur, eksempler og kode, 
 
 ## Lisens
 
-Ikke valgt ennå. Legg til en `LICENSE`-fil før repoet gjøres offentlig. Kompendiet lenker til og siterer korte utdrag fra tredjepartskilder, og demoene og eksempeldata i andre repoer har egne vilkår.
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Du kan kopiere, dele og bygge videre på innholdet, også kommersielt, så lenge du oppgir kilde: «Kompendium: Geografisk IT og kunstig intelligens, Claude (Anthropic) i samarbeid med Alexander S. Nossum», med lenke til repoet og lisensen, og opplyser om du har gjort endringer.
+
+Lisensen gjelder kompendiets egen tekst, figurer og kode. Tredjepartskilder det lenker til eller siterer korte utdrag fra, og demoene og eksempeldataene i andre repoer, har egne vilkår.
