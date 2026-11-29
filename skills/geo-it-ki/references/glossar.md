@@ -1,0 +1,88 @@
+<!-- Generert fra docs/index.html. Ikke rediger her. -->
+# Ordliste
+
+- **A*:** Algoritme for korteste vei som bruker et anslag på gjenstående avstand for å søke raskere enn Dijkstra.
+- **Aggregering:** Telle/summere objekter per område eller slå områder sammen (dissolve).
+- **AIS:** Automatic Identification System; sendere skip bruker til å melde posisjon, fart og kurs.
+- **API:** Grensesnitt som lar programmer hente data eller kalle tjenester hos hverandre, ofte over HTTP.
+- **Attributt:** Egenskap knyttet til et geografisk objekt, lagret i tabell.
+- **Bakgrunnskart:** Ferdig stilt kart (raster eller vektortiler) som legges under egne data.
+- **Buffer:** Sone av gitt avstand rundt et objekt.
+- **Choropleth:** Tematisk kart der flater farges etter klasser.
+- **Cloud native:** Formater laget for å leses direkte fra objektlagring med range requests.
+- **COG:** Cloud Optimized GeoTIFF; raster som kan leses i utdrag via HTTP.
+- **CRS:** Coordinate Reference System; koordinatsystem (datum + evt. projeksjon).
+- **CSW:** Catalogue Service for the Web; OGC-tjeneste for metadatasøk.
+- **DBSCAN:** Klyngealgoritme som grupperer punkter etter tetthet, finner klynger i vilkårlig form og markerer enkeltpunkter som støy. Krever `eps` og minste antall punkter.
+- **De-facto-standard:** Utbredt praksis uten formell standardisering (XYZ-tiles, MVT, ArcGIS REST).
+- **Dekningsanalyse:** Beregner hvor stor andel av befolkning eller areal som nås av en tjeneste, ofte med isokroner og befolkning på rutenett.
+- **Dijkstra:** Algoritme for korteste vei i en graf med ikke-negative kostnader. Brukes til ruter, isokroner og tilgjengelighet.
+- **Dissolve:** Slå sammen flater som deler en attributtverdi.
+- **Dot density:** Kart der hver prikk representerer et fast antall enheter.
+- **DuckDB:** Innebygd analysedatabase med spatial-utvidelse.
+- **Edge betweenness:** Hvor mange korteste veier mellom tilfeldige punktpar som går gjennom en kant. Måler hvor kritisk en strekning er.
+- **EPSG:** Registeret over koordinatsystemkoder (f.eks. 4326, 25833).
+- **EUREF89:** Norsk realisering av det europeiske referansesystemet ETRS89; grunnlag for UTM 32/33.
+- **FKB:** Felles kartdatabase; detaljerte Geovekst-data (FKB-A til D).
+- **FlatGeobuf:** Binært vektorformat med spatial indeks.
+- **GDAL / OGR:** Bibliotek og verktøy for lesing og skriving av raster- og vektorformater.
+- **GeoJSON:** JSON-basert vektorformat (RFC 7946), [lengdegrad, breddegrad].
+- **Geokoding:** Å gjøre en adresse eller et stedsnavn om til koordinater.
+- **Geonorge:** Norges geodataportal og kartkatalog.
+- **GeoPackage:** OGC-standard fildatabase på SQLite (.gpkg).
+- **GeoParquet:** Kolonnebasert format for vektordata, bygget på Parquet.
+- **Geovekst:** Samarbeid om å etablere og forvalte geodata (FKB).
+- **Graf:** Noder og kanter med kostnad; grunnlag for ruteberegning.
+- **H3:** Heksagonalt rutenett i flere oppløsninger, brukt til å aggregere punkter.
+- **Hallusinering:** At en språkmodell finner opp fakta, datasett, URL-er eller lag som ikke finnes.
+- **Harness:** Agentverktøyet rundt en språkmodell (for eksempel Claude Code) som gir den verktøy, tillatelser og en løkke. Ulike harnesser kan gi ulike resultater med samme modell.
+- **Heatmap:** Glatt tetthetsflate beregnet fra punkter (kernel density).
+- **Instruksjonsfil:** Fil (`AGENTS.md` eller `CLAUDE.md`) som agenten leser ved hver oppstart. Gjelder alltid.
+- **ISO 19115 / 19157:** Standarder for henholdsvis metadata og datakvalitet.
+- **Isokron:** Område man rekker innen en gitt reisetid.
+- **K-means:** Klyngealgoritme som deler alle punkter i et gitt antall (k) grupper. Har ingen støy og gir gjerne runde, jevnt store klynger.
+- **Kartogram:** Kart der geografi forvrenges eller forlates slik at størrelsen viser verdien (Dorling).
+- **KDE:** Kernel density estimation; glatter punkter til en kontinuerlig tetthetsflate. Bandwidth styrer glattingen.
+- **Klasse / klassifisering:** Inndeling av verdier i grupper (like intervaller, kvantiler, Jenks).
+- **Klyngeanalyse:** Metoder som grupperer objekter etter likhet eller nærhet (f.eks. DBSCAN og k-means).
+- **kNN:** *k nearest neighbours*: de k nærmeste naboene til et punkt. Brukes til nærhetsanalyse.
+- **Kostnadsfunksjon:** Regelen som gir hver kant i en graf en kostnad (lengde, tid, komfort, sol). Bestemmer hva «best rute» betyr.
+- **Lokaliseringsanalyse:** Analyse av hvor neste enhet bør ligge for å øke dekningen mest.
+- **MCP:** Model Context Protocol; åpen protokoll som kobler KI-agenter til verktøy og data.
+- **Metadata:** Data om data: innhold, opphav, kvalitet, lisens, CRS.
+- **MVT:** Mapbox Vector Tiles; mest brukte vektortileformat.
+- **NLOD:** Norsk lisens for offentlige data.
+- **NN2000:** Gjeldende norsk høydesystem.
+- **Normalisere:** Dele på areal eller innbyggertall slik at områder kan sammenlignes.
+- **NVDB:** Nasjonal vegdatabank.
+- **Objektlagring:** Lagring av filer som objekter i skyen (S3, Azure Blob, Google Cloud Storage), lest via HTTP.
+- **OGC:** Open Geospatial Consortium; standardiseringsorgan for geografisk informasjon.
+- **OGC API:** Moderne REST/JSON-baserte etterfølgere til WMS/WFS m.fl.
+- **Orientation entropy:** Mål for hvor ordnet retningene i et gatenett er. Lav verdi gir rutenett, høy verdi uregelmessig by.
+- **Overlay:** Kombinere to lag (intersection, union, difference …).
+- **Overture Maps:** Åpne globale kartdata i ett skjema, seks temaer.
+- **Plugin:** Innpakning av skills, instruksjoner, kommandoer og MCP-servere.
+- **PMTiles:** Hele flispyramiden i én fil, til statisk hosting.
+- **PostGIS:** Geografisk utvidelse til PostgreSQL.
+- **Projeksjon:** Matematisk metode for å avbilde jordoverflaten på et plan.
+- **Range request:** HTTP-forespørsel om bare en del av en fil. Gjør at cloud native-formater kan leses i utdrag.
+- **Raster:** Rutenett av celler med verdier.
+- **Romlig indeks:** Datastruktur (R-tre, GiST) som gir rask romlig søking.
+- **Romlig kobling:** Spatial join; koble attributter basert på geografisk relasjon.
+- **Shapefile:** Eldre ESRI-vektorformat bestående av flere filer.
+- **Simple Features:** OGC-standarden for geometrityper (punkt, linje, polygon og samlinger) som ST_-funksjonene bygger på.
+- **Skill:** Mappe med SKILL.md som gir en agent fagkunnskap og arbeidsflyt ved behov.
+- **SOSI:** Norsk utvekslingsformat for geografiske data fra Kartverket.
+- **Spatial SQL:** SQL med romlige funksjoner (`ST_Buffer`, `ST_Intersects` …), for eksempel i PostGIS og DuckDB.
+- **Språkmodell (LLM):** Modell trent på store tekstmengder som genererer tekst og kode. Grunnlaget for KI-agenter.
+- **STAC:** SpatioTemporal Asset Catalog; katalogisering av satellittdata.
+- **Stille feil:** Resultat som kjører uten feilmelding og ser riktig ut, men er feil.
+- **Tile (flis):** Ferdig utsnitt av et kart i en flispyramide, som bilde (raster) eller vektordata (MVT). Adresseres med z/x/y.
+- **Tissots indikatriks:** Sirkler på kartet som viser en projeksjons forvrengning.
+- **TSP:** Handelsreisendes problem: beste rekkefølge for å besøke flere steder og komme tilbake.
+- **UTM:** Universal Transverse Mercator: inndeling i soner med meterbasert koordinatsystem. I Norge brukes sone 32, 33 og 35 (EUREF89).
+- **uv:** Verktøy som installerer Python og pakker, låser versjonene og gjør analysen reproduserbar.
+- **Vektor:** Punkter, linjer og flater med attributter.
+- **WFS / WMS / WMTS / WCS:** Klassiske OGC-tjenester for henholdsvis vektorobjekter, kartbilder, fliser og raster.
+- **WGS 84:** Globalt geografisk koordinatsystem (EPSG:4326) brukt av GPS. Lengde/bredde i grader.
+- **WKT:** Well-Known Text: tekstformat for geometrier, for eksempel `POINT(10 59)`.

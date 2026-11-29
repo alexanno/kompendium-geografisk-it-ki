@@ -1,0 +1,12 @@
+{
+  "name": "kompendium-geografisk-it-ki",
+  "description": "Kompendium i geografisk IT og KI som skill for KI-agenter.",
+  "owner": { "name": "Alexander S. Nossum" },
+  "plugins": [
+    {
+      "name": "kompendium-geo-ki",
+      "source": "./",
+      "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter (skill geo-it-ki)."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kompendium-geo-ki",
+  "version": "1.0.0",
+  "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter: koordinatsystemer, norske geodata, formater, spatial SQL, ruter, nærhet/tetthet/dekning, verktøy, arkitektur og kritisk bruk av KI."
+}
