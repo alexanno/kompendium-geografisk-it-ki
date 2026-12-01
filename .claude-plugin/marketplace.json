@@ -6,7 +6,7 @@
     {
       "name": "kompendium-geo-ki",
       "source": "./",
-      "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter (skill geo-it-ki)."
+      "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter (skill geo-it-ki), med quiz (geo-quiz) og adventskalender (geo-julekalender) for studenter."
     }
   ]
 }

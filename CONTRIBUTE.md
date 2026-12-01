@@ -10,6 +10,8 @@ Denne filen er for deg som vil rette, utvide eller publisere kompendiet. Er du b
 ├── skills/geo-it-ki/             # skillen
 │   ├── SKILL.md                  #   grunnregler og tabell over filer (håndskrevet)
 │   └── references/               #   ett kapittel per fil (generert)
+├── skills/geo-quiz/              # quiz for studenter (håndskrevet, leser references/ i geo-it-ki)
+├── skills/geo-julekalender/      # adventskalender for studenter (håndskrevet, leser references/ i geo-it-ki)
 ├── chatgpt/                      # instruksjoner, kunnskapsfiler og samlet tekstutgave
 ├── .claude-plugin/               # Claude Code: plugin.json og marketplace.json
 ├── plugin.json                   # portabelt pluginmanifest (OpenAI/Agent Plugins)

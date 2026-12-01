@@ -69,4 +69,6 @@ Dette er en LLM-utgave av kompendiet «Geografisk IT og kunstig intelligens». I
 - **«Vurder dette resultatet»** → 16.2, 18 og sjekklisten i 16.4.
 - **«Skisser et prosjekt»** → 19.
 
+Ber studenten om quiz, repetisjon eller «dagens luke»/julekalender, bruk skillene `geo-quiz` og `geo-julekalender` i samme plugin.
+
 Kodeeksemplene i kompendiet er korte og illustrerende. Kjør og test dem mot de faktiske dataene før du stoler på dem, og sjekk versjonene av bibliotekene (geopandas, osmnx, DuckDB) mot gjeldende dokumentasjon.
