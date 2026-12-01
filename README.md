@@ -54,6 +54,10 @@ OpenAI bruker også `SKILL.md` ([dokumentasjon](https://learn.chatgpt.com/docs/b
 
 Gi agenten filen `AGENTS.md` og mappen `skills/geo-it-ki/`, og be den lese `SKILL.md` først. For chatverktøy uten filtilgang: lim inn `chatgpt/instruksjoner.md` og vedlegg de kapitlene du trenger fra `skills/geo-it-ki/references/`.
 
+### Én pakke: `kompendium-geo-ki.skill`
+
+Filen [`kompendium-geo-ki.skill`](kompendium-geo-ki.skill) er en zip med alle tre skills (`geo-it-ki`, `geo-quiz`, `geo-julekalender`), hver i sin mappe. Bruk den der du kan laste opp eller pakke ut en skill-fil. Skillene `geo-quiz` og `geo-julekalender` henter stoffet fra `geo-it-ki`, så ha alle tre med. Vil du pakke ut selv, kan filen åpnes som en vanlig zip.
+
 ### Skills for studenter: quiz og adventskalender
 
 Pluginen har to ekstra skills som bruker kompendiet som kilde. De installeres sammen med `geo-it-ki` (både med pluginen og med `npx skills add`). Installerer du mapper for hånd, ta med `skills/geo-it-ki/` også, siden de henter stoffet derfra.

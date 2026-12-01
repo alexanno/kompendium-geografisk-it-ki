@@ -12,5 +12,7 @@ jobs:
           python-version: "3.12"
       - name: Generer referansefilene på nytt
         run: python3 scripts/html_til_markdown.py
+      - name: Bygg skillpakken på nytt
+        run: python3 scripts/bygg_skillpakke.py
       - name: Feil hvis noe er endret (kjør scriptet lokalt og commit)
         run: git diff --exit-code

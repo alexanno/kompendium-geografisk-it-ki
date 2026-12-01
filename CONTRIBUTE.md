@@ -14,6 +14,7 @@ Denne filen er for deg som vil rette, utvide eller publisere kompendiet. Er du b
 ├── skills/geo-julekalender/      # adventskalender for studenter (håndskrevet, leser references/ i geo-it-ki)
 ├── chatgpt/                      # instruksjoner, kunnskapsfiler og samlet tekstutgave
 ├── .claude-plugin/               # Claude Code: plugin.json og marketplace.json
+├── kompendium-geo-ki.skill       # alle skills i én zip (generert av scripts/bygg_skillpakke.py)
 ├── plugin.json                   # portabelt pluginmanifest (OpenAI/Agent Plugins)
 ├── .agents/plugins/              # marketplace for Codex/ChatGPT
 ├── scripts/html_til_markdown.py  # genererer references/ og chatgpt/ fra docs/index.html
@@ -25,6 +26,7 @@ Denne filen er for deg som vil rette, utvide eller publisere kompendiet. Er du b
 
 - Kompendiet (`docs/index.html`) er en enkelt HTML-fil som redigeres for hånd. Følg stilen og kapittelmalen som allerede finnes: `h2` med `id="kN"`, «Kort sagt»-boks, nummererte `h3`, og en kildeliste med lenker til slutt.
 - Etter endringer: kjør `python3 scripts/html_til_markdown.py` (bare Python 3, ingen pakker), og commit også de genererte filene. GitHub Action `sjekk.yml` feiler ellers. Rediger aldri `skills/geo-it-ki/references/` eller `chatgpt/kunnskap/` for hånd.
+- Etter `html_til_markdown.py`: kjør `python3 scripts/bygg_skillpakke.py` og commit `kompendium-geo-ki.skill`. Den samler alle skills i `skills/` i én zip, og GitHub Action feiler hvis den er utdatert. Rediger den aldri for hånd.
 - Hold tabellen i `skills/geo-it-ki/SKILL.md` i takt med filnavnene.
 - Valider pluginen: `claude plugin validate .`
 - Meld feil og forslag som issues. Fakta skal ha kilde. Priser, versjoner og stjernetall endrer seg, så sjekk dem før du retter.
