@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kompendium-geo-ki",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "CC-BY-4.0",
-  "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter: koordinatsystemer, norske geodata, formater, spatial SQL, ruter, nærhet/tetthet/dekning, verktøy, arkitektur og kritisk bruk av KI."
+  "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter: koordinatsystemer, norske geodata, formater, spatial SQL, ruter, nærhet/tetthet/dekning, verktøy, arkitektur og kritisk bruk av KI. Pluss to skills for studenter: geo-quiz og geo-julekalender."
 }

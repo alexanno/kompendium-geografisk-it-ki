@@ -1,8 +1,8 @@
 {
   "name": "kompendium-geo-ki",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "CC-BY-4.0",
-  "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter: koordinatsystemer, norske geodata, formater, spatial SQL, ruter og nettverk, nærhet/tetthet/dekning, verktøy, arkitektur og kritisk bruk av KI. Skill med progressive disclosure.",
+  "description": "Kompendium i geografisk IT og KI som oppslagsverk for agenter: koordinatsystemer, norske geodata, formater, spatial SQL, ruter og nettverk, nærhet/tetthet/dekning, verktøy, arkitektur og kritisk bruk av KI. Skill med progressive disclosure. Pluss to skills for studenter: geo-quiz (quiz med flervalg og fritekst) og geo-julekalender (adventskalender med dagens fakta og oppgave).",
   "author": { "name": "Claude (Anthropic) i samarbeid med Alexander S. Nossum" },
   "homepage": "https://github.com/alexanno/kompendium-geografisk-it-ki",
   "keywords": ["gis", "geodata", "norge", "geopandas", "duckdb", "postgis", "ogr2ogr", "skill"]

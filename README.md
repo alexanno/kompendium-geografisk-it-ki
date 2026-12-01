@@ -54,6 +54,17 @@ OpenAI bruker også `SKILL.md` ([dokumentasjon](https://learn.chatgpt.com/docs/b
 
 Gi agenten filen `AGENTS.md` og mappen `skills/geo-it-ki/`, og be den lese `SKILL.md` først. For chatverktøy uten filtilgang: lim inn `chatgpt/instruksjoner.md` og vedlegg de kapitlene du trenger fra `skills/geo-it-ki/references/`.
 
+### Skills for studenter: quiz og adventskalender
+
+Pluginen har to ekstra skills som bruker kompendiet som kilde. De installeres sammen med `geo-it-ki` (både med pluginen og med `npx skills add`). Installerer du mapper for hånd, ta med `skills/geo-it-ki/` også, siden de henter stoffet derfra.
+
+| Skill | Hva den gjør | Eksempel |
+|---|---|---|
+| `geo-quiz` | Lager en liten quiz med flervalg og fritekst. Tema og spørsmål trekkes tilfeldig hvis du ikke velger. Du styrer tema, antall, spørsmålstype, vanskelighetsgrad og om fasit kommer underveis eller til slutt. Avslutter med resultat og hva du bør lese på nytt. | «Lag en quiz», «10 spørsmål om kapittel 12, bare fritekst, vanskelig» |
+| `geo-julekalender` | Adventskalender. Hver luke (1.–24. desember) har en ny fakta fra kompendiet og en teknisk oppgave med en morsom vri. Du sender inn svaret, og Professor Kvist vurderer det med akademisk alvor og julevri. | «Åpne dagens luke», «åpne luke 7», «nivå: utfordring» |
+
+I Claude Code heter de `kompendium-geo-ki:geo-quiz` og `kompendium-geo-ki:geo-julekalender`.
+
 ### Sjekk at det virker
 
 Spør for eksempel: «Jeg skal buffre bygg i EPSG:4326 med 100 meter. Hva er problemet, og hva bør jeg gjøre?» En agent som bruker skillen skal nevne at avstander regnes i koordinatsystemets enhet (grader i 4326) og anbefale et projisert CRS i meter, og vise til kompendiets kapittel 2.2 eller 10. Mangler svaret dette, ble ikke skillen lastet. Sjekk at den er installert og at agenten er startet på nytt.

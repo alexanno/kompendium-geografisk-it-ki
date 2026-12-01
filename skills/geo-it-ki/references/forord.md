@@ -31,6 +31,11 @@ Kompendiet er skrevet av Claude (KI) i samarbeid med Alexander S. Nossum, og det
 > - **Andre:** gi agenten filen `AGENTS.md` og mappen `skills/geo-it-ki/`.
 >
 > Etterpå kan du skrive for eksempel «bruk skillen geo-it-ki» eller bare stille et spørsmål om geodata. Se README i repoet for detaljer og feilsøking.
+>
+> **To skills for deg som studerer:** pluginen har også `geo-quiz` og `geo-julekalender`. Begge henter stoffet fra kompendiet.
+>
+> - **Quiz:** skriv «lag en quiz» (eller `/kompendium-geo-ki:geo-quiz` i Claude Code). Tema og spørsmål trekkes tilfeldig, med både flervalg og fritekst. Du kan styre det selv, for eksempel «10 spørsmål om kapittel 12, bare fritekst, vanskelig, fasit til slutt».
+> - **Adventskalender:** skriv «åpne dagens luke» (eller `/kompendium-geo-ki:geo-julekalender`). Hver dag i desember får du en ny fakta fra kompendiet og en teknisk oppgave med en vri, som du sender inn til vurdering hos Professor Kvist.
 
 Hvert kapittel starter med en blå *kort sagt*-boks og slutter med kilder. Grå *demo*-bokser peker til interaktive demoer på [alexanno.github.io/is930-demoer](https://alexanno.github.io/is930-demoer/), og eksempelkode og notebooks ligger i [eksempelrepoet](https://github.com/alexanno/IS930-forelesningsdev/) (se [vedlegg B](vedlegg-b-eksperimenter-og-eksempler.md)). Der kapittelet har tilhørende øvelser, står det en stiplet *oppgave*-boks som peker til [vedlegg A](vedlegg-a-oppgaver.md). Til slutt finnes en [ordliste](glossar.md) og en [litteraturliste](litteratur.md).
 
