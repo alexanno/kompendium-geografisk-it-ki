@@ -54,9 +54,9 @@ OpenAI bruker også `SKILL.md` ([dokumentasjon](https://learn.chatgpt.com/docs/b
 
 Gi agenten filen `AGENTS.md` og mappen `skills/geo-it-ki/`, og be den lese `SKILL.md` først. For chatverktøy uten filtilgang: lim inn `chatgpt/instruksjoner.md` og vedlegg de kapitlene du trenger fra `skills/geo-it-ki/references/`.
 
-### Én pakke: `kompendium-geo-ki.skill`
+### Én pakke: `kompendium-geo-ki.zip`
 
-Filen [`kompendium-geo-ki.skill`](kompendium-geo-ki.skill) er en zip med alle tre skills (`geo-it-ki`, `geo-quiz`, `geo-julekalender`), hver i sin mappe. Bruk den der du kan laste opp eller pakke ut en skill-fil. Skillene `geo-quiz` og `geo-julekalender` henter stoffet fra `geo-it-ki`, så ha alle tre med. Vil du pakke ut selv, kan filen åpnes som en vanlig zip.
+Filen [`kompendium-geo-ki.zip`](kompendium-geo-ki.zip) er hele pluginen med alle tre skills (`geo-it-ki`, `geo-quiz`, `geo-julekalender`). Last den opp der Claude tar imot plugin-filer (*Plugins → Upload a plugin*), eller pakk den ut i en pluginmappe. Zip-filen har `.claude-plugin/plugin.json` i roten.
 
 ### Skills for studenter: quiz og adventskalender
 
